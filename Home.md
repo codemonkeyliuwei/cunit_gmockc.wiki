@@ -13,7 +13,7 @@ Welcome to the cunit_gmockc wiki!
 
 #python -m SimpleHTTPServer
 
-Visit from web browser by [ip]:8000
+Visit **http://[ip]:8000** by web browser.
 
 # References
 *[C Mock - Google Mock Extension](https://github.com/hjagodzinski/C-Mock)
